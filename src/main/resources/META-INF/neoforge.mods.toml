@@ -1,0 +1,37 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+showAsResourcePack = false
+
+[[mods]]
+modId = "nsukmute"
+version = "1.0.1"
+displayName = "nsuk-npc-mute"
+authors = "yjysay21"
+description = '''
+给 NSUK《新：模拟大都市》加一个 NPC 一键静音按钮。
+按钮在 NSUK 配置界面标题栏右侧，小喇叭图标，点一下静音（喇叭画 X），再点一下恢复。
+纯客户端模组。非官方附属，与 NSUK 作者无关。
+作者：yjysay21
+'''
+
+[[dependencies.nsukmute]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.nsukmute]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.nsukmute]]
+modId = "simukraft"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "CLIENT"
